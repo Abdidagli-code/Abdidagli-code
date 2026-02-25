@@ -1,16 +1,16 @@
-## Hi there 👋
+# Selamlar, Ben Abdi! 👋
+ Bilgisayar Programcılığı Öğrencisi 
 
-<!--
-**Abdidagli-code/Abdidagli-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Şu an Burdur Mehmet Akif Ersoy Üniversitesi'nde (MAKÜ) 1. sınıf öğrencisiyim. Akademik başarımı (3.22 GANO) pratik projelerle birleştirerek kendimi geliştiriyorum.
 
-Here are some ideas to get you started:
+- **Diller:** C#, Python, SQL (Öğrenim aşamasında)
+- **Hedef:** Verimli algoritmalar ve kullanıcı dostu arayüzler geliştirmek.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Güncel Hedefler
+- [ ] Python ile ilk otomasyon projemı tamamlamak.
+- [ ] Veritabanı yönetiminde uzmanlaşmak.
+- [ ] Yatay geçiş sürecimi başarıyla tamamlamak.
+
+---
+📫 **Bana Ulaşın:** [[dagliabdi2020@gmail.com]
+
